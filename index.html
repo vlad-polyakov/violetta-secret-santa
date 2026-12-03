@@ -1,59 +1,135 @@
-<html>
-    <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap" rel="stylesheet">
-    </head>
-    <body style="background-color:#f4b278;"></body>
-    <div style="margin-left: auto;
-    margin-right: auto;
-    width: 50%;
-    padding-top: 40px;
-    font-size: 20px;
-    color: #006B6B;
-    font-weight: bold;
-    font-family: 'Roboto Serif', serif">
-       <p style="text-align: center;">
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f4b278;
+            font-family: 'Roboto Serif', serif;
+            color: #006B6B;
+            margin: 0;
+            padding: 0;
+        }
+        .intro {
+            margin: 0 auto;
+            width: 60%;
+            padding-top: 40px;
+            font-size: 20px;
+            font-weight: bold;
+            text-align: center;
+        }
+        .gifts-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px 60px;
+        }
+        .gift-card {
+            width: 340px; /* Чуть шире картинки, чтобы текст красиво ложился */
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        .gift-card img {
+            width: 300px;
+            height: 400px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .gift-caption {
+            margin-top: 12px;
+            font-size: 16px;
+            line-height: 1.4;
+        }
+        .gift-article {
+            font-weight: bold;
+            display: block;
+        }
+        .gift-note {
+            font-size: 14px;
+            font-style: italic;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+<div class="intro">
+    <p>
         Привет! Меня зовут Виолетта 👋 <br />
-        Ниже будет мой виш-лист, но сейчас немного обо мне <br />
-        </p>
-        <p>
-        ❣️ Мой любимый праздник - Новый год 🎄 <br />
-        ❣️ Я очень люблю деток и могу сутки напролет рассказывать кучу историй <br />
-        ❣️ Мой любимый цвет розовый, хотя я всем вечно доказываю обратное 🌸 
-        </p>
-        
-    </div>
-    <div style="padding-bottom: 40px;
-    padding-left: 40px;
-    padding-right: 40px;
-    display: flex;
-    justify-content: center;
-    flex-direction: row;
-    align-items: center;
-    text-align: center;">
-        <div>
-             <img src="secret_santa1.jpg" style="padding-top: 40px; width: 60%; height: 60%;" >
-        </div>
-        <div style="align-items: center;">
-            <img src="picture1.png" style="padding-top: 40px; padding-left: 40px; width: 100%; opacity: 0.5;" >
+        Дорогой Дедушка Мороз! 😀 <br />
+        Я весь год вела себя хорошо и хочу,
+        чтобы ты подарил мне что-то из нижеперечисленных подарков <br />
+    </p>
+</div>
+
+<div class="gifts-grid">
+    <!-- Подарок 1 -->
+    <div class="gift-card">
+        <img src="picture1.png" alt="Подарок 1">
+        <div class="gift-caption">
+            <span class="gift-article">Артикул WB: 155407845</span>
         </div>
     </div>
-     <div style="padding-top: 40px;
-    padding-bottom: 40px;
-    padding-left: 60px;
-    padding-right: 40px;
-    display: flex;
-    justify-content: center;
-    flex-direction: row;
-    align-items: center;
-    text-align: center;">
-        <div>
-             <img src="picture2.png" style="padding-top: 40px; width: 90%; opacity: 0.5;" >
-        </div>
-        <div style="align-items: center;">
-            <img src="secret_santa2.jpg" style="padding-top: 40px; padding-left: 20px; width: 60%; height: 60%; " >
+
+    <!-- Подарок 2 -->
+    <div class="gift-card">
+        <img src="picture2.png" alt="Подарок 2">
+        <div class="gift-caption">
+            <span class="gift-article">Артикул WB: 850633598</span>
         </div>
     </div>
-    
+
+    <!-- Подарок 3 -->
+    <div class="gift-card">
+        <img src="picture3.png" alt="Подарок 3">
+        <div class="gift-caption">
+            <span class="gift-article">Артикул WB: 177404875</span>
+        </div>
+    </div>
+
+    <!-- Подарок 4 -->
+    <div class="gift-card">
+        <img src="picture4.png" alt="Подарок 4">
+        <div class="gift-caption">
+            <span class="gift-article">Артикул ОЗОН: 5080850001</span>
+            <span class="gift-note">Доставка из Китая, так что надо заранее заказать</span>
+        </div>
+    </div>
+
+    <!-- Подарок 5 -->
+    <div class="gift-card">
+        <img src="picture5.png" alt="Подарок 5">
+        <div class="gift-caption">
+            <span class="gift-article">Артикул ОЗОН: 2558938465</span>
+            <span class="gift-note">Доставка из Китая, так что надо заранее заказать</span>
+        </div>
+    </div>
+
+    <!-- Подарок 6 -->
+    <div class="gift-card">
+        <img src="picture6.png" alt="Подарок 6">
+        <div class="gift-caption">
+            <span class="gift-article">Артикул ОЗОН: 5198840970</span>
+        </div>
+    </div>
+
+    <!-- Подарок 7 -->
+    <div class="gift-card">
+        <img src="picture7.png" alt="Подарок 7">
+        <div class="gift-caption">
+            <span class="gift-article">Артикул ОЗОН: 5422603584</span>
+        </div>
+    </div>
+</div>
+
+</body>
 </html>
