@@ -44,6 +44,36 @@
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
         }
 
+        /* Нижний блок для 7-го подарка с двумя картинками по бокам */
+        .bottom-row {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            margin-top: 10px;
+        }
+        .bottom-images {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+        .bottom-images img {
+            width: 220px;
+            height: 295px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        .bottom-images img.sub-picture {
+            border-radius: 0;
+            box-shadow: none;
+            filter: brightness(1.06) contrast(1.15); /* Дотягивает почти-белый фон до чисто белого */
+            mix-blend-mode: multiply; /* Убирает белый фон */
+            opacity: 0.7; /* Чуть прозрачнее (~30%) */
+        }
+
         .gift-caption {
             margin-top: 12px;
             font-size: 16px;
@@ -122,9 +152,13 @@
         </div>
     </div>
 
-    <!-- Подарок 7 -->
-    <div class="gift-card">
-        <img src="picture7.png" alt="Подарок 7">
+    <!-- Подарок 7 + две дополнительные картинки по бокам -->
+    <div class="bottom-row">
+        <div class="bottom-images">
+            <img src="subpicture1.jpg" class="sub-picture" alt="Доп. фото 1">
+            <img src="picture7.png" alt="Подарок 7">
+            <img src="subpicture2.jpg" class="sub-picture" alt="Доп. фото 2">
+        </div>
         <div class="gift-caption">
             <span class="gift-article">Артикул ОЗОН: 5422603584</span>
         </div>
